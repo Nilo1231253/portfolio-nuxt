@@ -25,13 +25,14 @@ watch(() => route.path, () => {
   <header class="sticky top-0 z-30 border-b border-base-300 bg-neutral text-neutral-content shadow-sm">
     <nav class="container mx-auto flex min-h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
       <div class="shrink-0">
-        <NuxtLink to="/" class="btn btn-ghost gap-3 px-2 text-neutral-content hover:bg-neutral-focus">
-          <span class="avatar placeholder">
-            <span class="w-10 rounded-full bg-primary text-primary-content">
-              <span class="font-display text-lg font-bold">G</span>
-            </span>
+        <NuxtLink to="/" class="site-brand">
+          <span
+            class="grid size-10 shrink-0 place-items-center rounded-full bg-primary font-display text-lg font-bold leading-none text-primary-content"
+            aria-hidden="true"
+          >
+            G
           </span>
-          <span class="font-display text-base font-bold sm:text-lg">Georcy Nilo Perez</span>
+          <span class="brand-name font-display text-base font-bold sm:text-lg">Georcy Nilo Perez</span>
         </NuxtLink>
       </div>
 

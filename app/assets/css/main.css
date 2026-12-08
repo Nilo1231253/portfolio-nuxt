@@ -17,6 +17,33 @@ body {
   @apply bg-base-200 font-sans text-base-content antialiased;
 }
 
+.site-brand,
+.site-brand:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.5rem;
+  padding: 0.375rem 0.5rem;
+  background-color: transparent;
+  color: #fff;
+  transition: background-color 150ms ease;
+}
+
+.site-brand .brand-name {
+  color: #fff;
+}
+
+.site-brand:hover,
+.site-brand:focus-visible {
+  background-color: rgb(255 255 255 / 10%);
+  color: #fff;
+}
+
+.site-brand:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
 ::selection {
   @apply bg-primary text-primary-content;
 }

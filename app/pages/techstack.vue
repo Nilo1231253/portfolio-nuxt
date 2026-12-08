@@ -15,17 +15,12 @@ const skills = [
   { name: 'MySQL', category: 'Databases', icon: Database, description: 'Working with relational data and SQL queries.' },
   { name: 'PostgreSQL', category: 'Databases', icon: Database, description: 'Exploring a feature-rich relational database system.' },
   { name: 'Android Studio', category: 'Platforms', icon: Smartphone, description: 'The development environment for Android applications.' },
-  { name: 'Kotlin', category: 'Programming', icon: Braces, description: 'A modern language for Android development.' },
+  { name: 'MongoDB', category: 'Databases', icon: Database, description: 'Learning document-oriented data storage and MongoDB queries.' },
   { name: 'Git', category: 'Tools', icon: GitBranch, description: 'Tracking changes and collaborating on code.' },
   { name: 'GitHub', category: 'Tools', icon: CodeXml, description: 'Hosting code and collaborating on projects.' },
   { name: 'VS Code', category: 'Tools', icon: Monitor, description: 'A flexible editor for everyday development.' },
 ]
 
-const categoryCounts = computed(() => {
-  const counts = new Map<string, number>()
-  for (const skill of skills) counts.set(skill.category, (counts.get(skill.category) ?? 0) + 1)
-  return Array.from(counts, ([name, count]) => ({ name, count }))
-})
 </script>
 
 <template>
@@ -44,8 +39,5 @@ const categoryCounts = computed(() => {
       />
     </div>
 
-    <div class="mx-auto mt-8 max-w-3xl">
-      <SkillsChart :categories="categoryCounts" />
-    </div>
   </div>
 </template>

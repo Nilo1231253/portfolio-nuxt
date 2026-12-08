@@ -8,7 +8,7 @@ usePortfolioSeo(
 
 const focusAreas = [
   { title: 'Networking', description: 'Building practical networking and infrastructure fundamentals.', icon: Network },
-  { title: 'Programming', description: 'Learning through C, Python, Java, Kotlin, and web technologies.', icon: Braces },
+  { title: 'Programming', description: 'Learning through C, Python, Java, SQL, MongoDB, and web technologies.', icon: Braces },
   { title: 'Data', description: 'Working with SQL and relational database concepts.', icon: Database },
 ]
 </script>
@@ -31,7 +31,7 @@ const focusAreas = [
             <p class="leading-relaxed text-base-content/70">
               I'm an aspiring network administrator and a hardworking team player with a solid foundation in programming
               and infrastructure basics. I have developed a versatile skill set that includes C, basic Python, Java,
-              Kotlin, and SQL database management.
+              MongoDB, and SQL database management.
             </p>
             <p class="leading-relaxed text-base-content/70">
               My goal is to grow into network administration and infrastructure management, helping teams maintain

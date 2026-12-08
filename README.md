@@ -1,6 +1,6 @@
 # Georcy Nilo Perez Portfolio
 
-A Nuxt portfolio featuring reusable Vue components, Tailwind CSS, DaisyUI, Lucide icons, page metadata, a custom 404 page, and an ECharts skills overview.
+A Nuxt portfolio featuring reusable Vue components, Tailwind CSS, DaisyUI, Lucide icons, page metadata, and a custom 404 page.
 
 ## Run locally
 
