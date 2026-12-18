@@ -21,6 +21,11 @@ const skills = [
   { name: 'VS Code', category: 'Tools', icon: Monitor, description: 'A flexible editor for everyday development.' },
 ]
 
+const skillCategoryCounts = [...skills.reduce((counts, skill) => {
+  counts.set(skill.category, (counts.get(skill.category) ?? 0) + 1)
+  return counts
+}, new Map<string, number>())].map(([name, count]) => ({ name, count }))
+
 </script>
 
 <template>
@@ -39,5 +44,6 @@ const skills = [
       />
     </div>
 
+    <SkillCategoryChart :categories="skillCategoryCounts" />
   </div>
 </template>
